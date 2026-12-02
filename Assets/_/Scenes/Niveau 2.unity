@@ -5767,7 +5767,7 @@ MonoBehaviour:
         m_Calls: []
   - dialogueCharacter: {fileID: 11400000, guid: 1f390c1de92c09a4990eabd6c6252150, type: 2}
     sentence: "N\xE9anmoins, si j'\xE9tais vous, je ne poursuiverais pas cet objectif...
-      Mais bon. C,est ma vie, pas la v\xF4tre."
+      Mais bon. C'est votre vie, pas la mienne."
     skipDelayTime: 0
     sentenceSound: {fileID: 0}
     sentenceEvent:
@@ -5780,12 +5780,12 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 834029776}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: -155143095099577145, guid: 717928656354a7541881546f7a1e49c8, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 99a9a8a27f547424cb6fc3621118a60d, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
